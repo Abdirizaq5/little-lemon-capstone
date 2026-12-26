@@ -96,7 +96,7 @@ validation, component structure, testing and responsive design.
 
 ## Author
 
-Abdi
+Abdirizaq Hersi
 
 ## License
 
